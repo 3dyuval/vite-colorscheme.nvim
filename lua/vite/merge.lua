@@ -50,5 +50,9 @@ return function(palette, overrides)
     dark_muted = p.dimmed.dark_muted,
     line_nr = p.neutral.line_nr,
     cursor_line = p.bg.cursor_line,
+    border = p.bg.border,
+    gray = p.neutral.gray,
+    gray_dim = p.neutral.gray_dim,
+    purple_deep = p.highlight.purple_deep,
   }
 end

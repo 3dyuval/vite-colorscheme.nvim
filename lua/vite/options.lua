@@ -10,6 +10,7 @@ M.dark = {
     highlight = "#14121a",
     visual = "#3b3440",
     cursor_line = "#14121a",
+    border = "#2e2e32",
   },
   highlight = {
     fg = "#ffffff",
@@ -18,6 +19,7 @@ M.dark = {
     teal = "#827a89",
     yellow = "#f9b44e",
     blue = "#6c3bff",
+    purple_deep = "#370a7f",
   },
   dimmed = {
     fg = "#827a89",
@@ -33,6 +35,8 @@ M.dark = {
   neutral = {
     fg = "#c4bfcc",
     line_nr = "#5a4f63",
+    gray = "#98989f",
+    gray_dim = "#67676c",
   },
 }
 
@@ -43,6 +47,7 @@ M.dark_dimmed = {
     highlight = "#14121a",
     visual = "#3b3440",
     cursor_line = "#14121a",
+    border = "#333338",
   },
   highlight = {
     fg = "#d4cfdb",
@@ -51,6 +56,7 @@ M.dark_dimmed = {
     teal = "#6e6578",
     yellow = "#c9a46a",
     blue = "#6848b8",
+    purple_deep = "#2d0a68",
   },
   dimmed = {
     fg = "#6e6578",
@@ -66,6 +72,8 @@ M.dark_dimmed = {
   neutral = {
     fg = "#a09aa8",
     line_nr = "#4a4250",
+    gray = "#88888f",
+    gray_dim = "#5a5a5f",
   },
 }
 
@@ -76,6 +84,7 @@ M.light = {
     highlight = "#eeedf0",
     visual = "#d8d5dd",
     cursor_line = "#f4f3ec",
+    border = "#e2e2e3",
   },
   highlight = {
     fg = "#16171d",
@@ -84,6 +93,7 @@ M.light = {
     teal = "#605868",
     yellow = "#915930",
     blue = "#6c3bff",
+    purple_deep = "#370a7f",
   },
   dimmed = {
     fg = "#605868",
@@ -99,6 +109,8 @@ M.light = {
   neutral = {
     fg = "#3a3440",
     line_nr = "#b0abb5",
+    gray = "#67676c",
+    gray_dim = "#98989f",
   },
 }
 
@@ -109,6 +121,7 @@ M.light_dimmed = {
     highlight = "#eeedf0",
     visual = "#d8d5dd",
     cursor_line = "#f4f3ec",
+    border = "#d5d5d8",
   },
   highlight = {
     fg = "#3a3540",
@@ -117,6 +130,7 @@ M.light_dimmed = {
     teal = "#9a9299",
     yellow = "#a07050",
     blue = "#7a5cbf",
+    purple_deep = "#4a2090",
   },
   dimmed = {
     fg = "#9a9299",
@@ -132,6 +146,8 @@ M.light_dimmed = {
   neutral = {
     fg = "#605a68",
     line_nr = "#c0bbc5",
+    gray = "#7a7a80",
+    gray_dim = "#a5a5aa",
   },
 }
 
